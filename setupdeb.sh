@@ -38,6 +38,8 @@ if [ "$start" = "y" ]; then
 		echo "invalid choice"
 
 	fi
+	bar
+	echo "Installation done !"
 elif [ "$start" = "n" ]; then
 	echo "exiting"
 	exit
